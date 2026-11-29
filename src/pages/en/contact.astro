@@ -6,8 +6,8 @@ import { route } from '../../i18n/routes';
 const lang = 'en';
 ---
 <PageLayout title={`Contact – ${SITE_NAMES[lang]}`} description="Write to the publisher of BTP Netto: report a wrong price, rate or calculation, a new auction or postal bond, a question about the method, or embed the comparison tool." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contact</h1>
     <p>One address, read every week: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no phone line: this site sells nothing.</p>
     <h2>Reporting an error</h2>
     <p>For a price, a rate or a calculation, attach the Treasury PDF, the Poste page or the legal text that contradicts the site, or paste the tool’s share link: it holds your choices and nothing else. Never send us bank statements or securities account details. The procedure is in the <a href={route('editorial', lang)}>editorial policy</a>.</p>

@@ -45,7 +45,7 @@ export function Shell({ form, result, id, below }: { form: ReactNode; result: Re
   return (
     <div className="rechner not-prose rounded-xl border border-navy-200 bg-white p-4 sm:p-6" data-chrome data-calc={id}>
       <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] lg:items-start lg:gap-6">
-        <form ref={formRef} onSubmit={(e) => e.preventDefault()} onFocus={() => setSaisie(true)} onBlur={() => setSaisie(false)} className="space-y-5 scroll-mb-24">{form}</form>
+        <form ref={formRef} onSubmit={(e) => e.preventDefault()} onFocus={() => setSaisie(true)} onBlur={() => setSaisie(false)} className="space-y-5 scroll-mb-24 lg:self-start lg:[@media(min-height:720px)]:sticky lg:[@media(min-height:720px)]:top-20">{form}</form>
         <div ref={card} aria-live="polite" data-resultat className="mt-6 rounded-xl border border-accent-200 bg-accent-50/60 p-4 sm:p-5 lg:sticky lg:top-20 lg:mt-0"><KeyFigure.Provider value={setKey}>{result}</KeyFigure.Provider></div>
       </div>
       {below}

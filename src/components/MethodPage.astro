@@ -32,7 +32,7 @@ const faqs = it ? [
 ];
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: h1, description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: h1, path }]), faqSchema(faqs, lang)]} faqs={faqs} breadcrumbs={[{ label: h1 }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">{h1}</h1></header>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">{h1}</h1></header>
   {it ? (
   <div class="prose prose-slate max-w-none">
     <p>Ogni risultato del sito nasce da quattro gruppi di dati, letti il {d(P.retrieved_at)} e raccolti nel file <code>src/data/params-2026.json</code>: i risultati delle aste del Dipartimento del Tesoro ({nBtp} BTP a tasso fisso (Buoni del Tesoro poliennali) e {nBot} BOT (Buoni ordinari del Tesoro) ancora in vita, l’ultima asta letta è del {d(M.ULTIMA_ASTA.asta)}), i comunicati del MEF su BTP Valore e BTP Italia, le condizioni dei Buoni fruttiferi postali pubblicate da Poste Italiane e i tassi medi sui depositi delle famiglie pubblicati dalla BCE. Nessuna pagina scrive un numero a mano.</p>

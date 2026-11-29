@@ -5,8 +5,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Politica editoriale – ${SITE_NAMES[lang]}`} description="Da dove vengono prezzi d’asta, tassi dei Buoni e tassi dei depositi pubblicati qui, chi ne risponde, quando vengono riletti e cosa succede quando si segnala un errore." lang={lang} noindex={true} breadcrumbs={[{ label: 'Politica editoriale' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Politica editoriale e delle correzioni</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Politica editoriale e delle correzioni</h1>
     <p>Un prezzo d’asta letto male sposta il rendimento netto; un tasso dei Buoni vecchio di un anno fa sbagliare il confronto. Ecco da dove vengono i nostri dati e cosa facciamo quando uno è sbagliato.</p>
     <h2>Responsabilità</h2><p>{AUTHOR_NAME} risponde di ogni prezzo, tasso, data e calcolo degli strumenti. Un dato che non corrisponde alla sua fonte si segnala a <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
     <h2>Solo fonti primarie</h2>

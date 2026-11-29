@@ -6,8 +6,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Note legali – ${SITE_NAMES[lang]}`} description="Editore, direttore della pubblicazione, hosting, proprietà intellettuale, testi di legge e pagine ufficiali citati, limiti di responsabilità e legge applicabile del sito." lang={lang} noindex={true} breadcrumbs={[{ label: 'Note legali' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Note legali</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Note legali</h1>
     <p>Informazioni pubblicate ai sensi dell’articolo 6 III-1 della legge francese n. 2004-575 del 21 giugno 2004 sulla fiducia nell’economia digitale (LCEN), essendo l’editore stabilito in Francia, e dell’articolo 7 del decreto legislativo 9 aprile 2003 n. 70.</p>
     <h2>Editore</h2>
     <LegalIdentity lang={lang} />

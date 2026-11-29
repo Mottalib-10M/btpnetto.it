@@ -6,8 +6,8 @@ import { route } from '../../i18n/routes';
 const lang = 'it';
 ---
 <PageLayout title={`Contatti – ${SITE_NAMES[lang]}`} description="Scrivi all’editore di BTP Netto: segnala un prezzo, un tasso o un calcolo sbagliato, una nuova asta o un nuovo Buono, una domanda sul metodo, oppure inserisci lo strumento." lang={lang} noindex={true} breadcrumbs={[{ label: 'Contatti' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Contatti</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contatti</h1>
     <p>Un solo indirizzo, letto ogni settimana: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Non c’è una linea telefonica: questo sito non vende nulla.</p>
     <h2>Segnalare un errore</h2>
     <p>Per un prezzo, un tasso o un calcolo, allega il PDF del Tesoro, la pagina di Poste o il testo di legge che contraddice il sito, oppure incolla il link di condivisione dello strumento: contiene le tue scelte e nient’altro. Non mandarci mai estratti conto o dati del tuo deposito titoli. La procedura è nella <a href={route('editorial', lang)}>politica editoriale</a>.</p>

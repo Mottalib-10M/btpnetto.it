@@ -42,11 +42,13 @@ const parts = sezioni(x.body(H)).split(/<!--mini:([A-Za-z0-9_]+)-->/);
 const cats = navCategories(lang);
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} sources={sources}>
+  <Fragment slot="bandeau">
   <header class="mb-3">
     <h1 style="hyphens: manual" class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
     <p class="mt-2 text-base text-navy-700 max-sm:text-[0.95rem] sm:text-lg">{x.intro}</p>
   </header>
   <div data-outil><Outil tool="confronto" lang={lang} id="home" methodHref={route('method', lang)} /></div>
+  </Fragment>
   <p class="mt-3 text-sm text-navy-700">{it ? 'Gratis e senza registrazione: il calcolo si fa sul tuo telefono o computer, gli importi che scrivi non vengono inviati né salvati.' : 'Free, no sign-up: the calculation runs on your phone or computer, the amounts you type are neither sent nor stored.'}</p>
   <Clamp text={resume} lang={lang} id="clamp-home" sentences={2} class="mt-4" />
   <p class="mt-3 text-sm text-navy-600">{it ? 'Di' : 'By'} <a href={route('about', lang)} class="underline">{AUTHOR_NAME}</a> · <a href={route('method', lang)} class="underline">{it ? 'Metodo e fonti' : 'Method and sources'}</a> · <a href={route('rendimento-btp', lang)} class="underline">{it ? 'Calcola un BTP preciso' : 'Work out one BTP'}</a></p>

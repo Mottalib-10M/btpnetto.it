@@ -82,7 +82,6 @@ export default function SpecTool({ kind, lang, id, opts, methodHref }: Props) {
       <Head label={out.head[0]} value={out.head[1]} sub={out.sub} />
       {out.alert && <p data-alerte role="note" className="mt-2 border-l-4 border-amber-500 pl-2 text-sm font-semibold text-navy-900">{out.alert}</p>}
       <Rows rows={out.rows} />
-      {out.note && <Note>{out.note}</Note>}
       {out.ics && out.ics.length > 0 && (
         <button type="button" onClick={() => downloadIcs(out.ics!, lang === 'en' ? 'btp-coupon-dates.ics' : 'scadenze-btp.ics')}
           className="mt-3 inline-flex h-11 items-center rounded-lg border border-navy-300 bg-white px-4 text-sm font-semibold text-navy-800 hover:bg-navy-50">
@@ -92,7 +91,9 @@ export default function SpecTool({ kind, lang, id, opts, methodHref }: Props) {
       <MethodLink href={methodHref} lang={lang} />
     </>
   );
-  const below = out.table ? (
+  // La note de lecture sous les deux colonnes, sur toute la largeur (dans la colonne de 24rem : long texte étroit à côté d'un grand vide).
+  const note = out.note ? <Note>{out.note}</Note> : null;
+  const below = out.table ? (<>{note}
     <div className="mt-5 overflow-x-auto">
       {/* Fiches sous 768 px (lib/tableaux.ts) : coupé à droite, le tableau cachait la colonne du net (testeurs naïfs du 2026-11-14). */}
       <table className="empile w-full text-sm">
@@ -100,7 +101,7 @@ export default function SpecTool({ kind, lang, id, opts, methodHref }: Props) {
         <thead><tr>{out.table.headers.map((h, k) => <th key={h} scope="col" className={`border-b border-navy-300 px-2 py-1.5 font-semibold text-navy-900 ${out.table!.align?.[k] === 'r' ? 'text-right' : 'text-left'}`}>{h}</th>)}</tr></thead>
         <tbody>{out.table.rows.map((r, n) => { const lab = etiquettes(out.table!.headers, r.length); return <tr key={n}>{r.map((c, k) => <td key={k} data-label={lab[k]} className={`tabular-nums border-b border-navy-100 px-2 py-1.5 text-navy-800 ${out.table!.align?.[k] === 'r' ? 'text-right' : 'text-left'}`}>{c}</td>)}</tr>; })}</tbody>
       </table>
-    </div>
-  ) : undefined;
+    </div></>
+  ) : note ?? undefined;
   return <Shell id={id} form={form} result={result} below={below} />;
 }

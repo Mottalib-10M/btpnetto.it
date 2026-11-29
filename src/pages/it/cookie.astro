@@ -9,8 +9,8 @@ const description = GA4_ID ? 'Solo i cookie di misurazione del pubblico di Googl
 {/* Pagina scritta a mano sul modello di scripts/gen-legal-pages.py (italiano non gestito dal
      generatore), con gli stessi fatti delle pagine inglesi e i due stati GA4 / senza GA4. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Cookie' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-3"><h1 class="text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Cookie</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Cookie</h1>
     {GA4_ID ? (<>
     <p>Il sito deposita i cookie di misurazione del pubblico di Google Analytics e solo quelli: nessun cookie pubblicitario, nessun cookie dei social network. Il dettaglio del trattamento è nell’<a href={route('privacy', lang)}>informativa privacy</a>.</p>
     <h2>Cookie depositati</h2>
