@@ -12,7 +12,8 @@ export const CURRENCY = 'EUR';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+/** Date du dernier commit qui touche le contenu, écrite par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"it": "Editore di strumenti indipendenti sul rendimento netto di BTP, BOT, Buoni fruttiferi postali e conti deposito, calcolato dai dati ufficiali del Tesoro", "en": "Publisher of independent tools on the net return of Italian BTP and BOT government bonds, postal savings bonds and deposit accounts, worked out from official Treasury data"};
 export const AUTHOR_DESC: Record<string, string> = {"it": "Radif Partners legge i risultati delle aste pubblicati dal Dipartimento del Tesoro, i comunicati del MEF sui BTP Valore e BTP Italia, le condizioni dei Buoni fruttiferi postali pubblicate da Poste Italiane e i tassi medi sui depositi della BCE, e ne ricava calcoli che girano nel browser: netto a scadenza dopo il 12,5 % o il 26 % e il bollo dello 0,20 %. Radif Partners non è il MEF, Poste Italiane né una banca, non colloca titoli e non dà consigli d'investimento.", "en": "Radif Partners reads the auction results published by Italy's Treasury Department, the Ministry of Economy's releases on BTP Valore and BTP Italia, the postal savings bond terms published by Poste Italiane and the ECB's average deposit rates, and turns them into calculations that run in your browser: net at maturity after the 12.5% or 26% tax and the 0.20% stamp duty. It is not the Ministry, Poste Italiane or a bank, sells no securities and gives no investment advice."};
